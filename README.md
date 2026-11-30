@@ -1,4 +1,8 @@
 # ros-amr-navigation
+![TurtleBot3 in a Gazebo office world, mapped online by slam_toolbox and driven to goals by this stack, seen in RViz2](docs/screenshots/amr_drive.webp)
+
+*RViz2, sped up: a TurtleBot3 in a Gazebo office world, mapped online by `slam_toolbox` while this stack plans and drives it to each goal.*
+
 ![alt text](docs/screenshots/amr_screenshot_1.png)
 ![alt text](docs/screenshots/amr_screenshot_2.png)
 ![alt text](docs/screenshots/amr_screenshot_3.png)
